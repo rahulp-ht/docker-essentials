@@ -1,5 +1,5 @@
 # Docker Essentials — Sample API
-
+###
 Node.js API containerized with Docker and PostgreSQL using Docker Compose.
 
 ## Project Structure
